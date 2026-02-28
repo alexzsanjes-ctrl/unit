@@ -1,13 +1,13 @@
 package ru.netology.unit;
 
-import org.junit.jupiter.api.Test;
+import org.junit.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.Assert.assertEquals;
 
-class CashBackHackerServiceTest {
+public class CashBackHackerServiceTest {
 
     @Test
-    void ShouldRemainIfAmountLessThousand() {
+    public void ShouldRemainIfAmountLessThousand() {
         CashBackHackerService cashBackHackerService = new CashBackHackerService();
         int amount = 900;
 
@@ -18,7 +18,7 @@ class CashBackHackerServiceTest {
     }
 
     @Test
-    void ShouldNotRemainIfAmountIsThousand() {
+    public void ShouldNotRemainIfAmountIsThousand() {
         CashBackHackerService cashBackHackerService = new CashBackHackerService();
         int amount = 1000;
 
@@ -29,7 +29,7 @@ class CashBackHackerServiceTest {
     }
 
     @Test
-    void ShouldRemainIfAmountBetweenOneAndTwoThousand() {
+    public void ShouldRemainIfAmountBetweenOneAndTwoThousand() {
         CashBackHackerService cashBackHackerService = new CashBackHackerService();
         int amount = 1500;
 
